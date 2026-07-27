@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: "Sobre mí — MIFSUT | MIFSUT",
+  title: "Sobre mí — MIFSUT",
   description: "Soy MIFSUT. Construyo plataformas web con IA, sistemas embebidos con ESP32 y pipelines de automatización. Basado en España.",
 };
 
