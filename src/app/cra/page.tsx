@@ -65,6 +65,10 @@ export default function CRA() {
           ·{" "}
           <a href="/guias/secure-cra-ayuda/" className="underline hover:text-white">
             Ayuda SECURE de hasta 30.000 €
+          </a>{" "}
+          ·{" "}
+          <a href="/guias/cra-aviso-vulnerabilidades/" className="underline hover:text-white">
+            Avisar de una vulnerabilidad explotada
           </a>
           .
         </p>

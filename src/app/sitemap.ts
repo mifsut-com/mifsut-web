@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guias/cra-firmware-esp32/",
     "/guias/laboratorio-ot-docker/",
     "/guias/secure-cra-ayuda/",
+    "/guias/cra-aviso-vulnerabilidades/",
     "/live/",
     "/privacidad/",
     "/terminos/",
