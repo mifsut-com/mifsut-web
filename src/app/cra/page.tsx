@@ -70,6 +70,11 @@ export default function CRA() {
           <a href="/guias/cra-aviso-vulnerabilidades/" className="underline hover:text-white">
             Avisar de una vulnerabilidad explotada
           </a>
+          {" "}
+          ·{" "}
+          <a href="/guias/cra-security-txt/" className="underline hover:text-white">
+            security.txt y política de divulgación
+          </a>
           .
         </p>
         <p className="mt-4 text-sm text-neutral-500">

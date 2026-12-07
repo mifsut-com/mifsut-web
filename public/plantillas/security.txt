@@ -1,0 +1,13 @@
+# Plantilla de security.txt (RFC 9116). Cámbialo todo lo que pone TU_...
+# Se publica en https://TU_DOMINIO/.well-known/security.txt (HTTPS, texto plano, UTF-8).
+# Borra estas líneas de comentario si quieres; los comentarios con # son válidos.
+
+Contact: mailto:seguridad@TU_DOMINIO
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://TU_DOMINIO/.well-known/security.txt
+Policy: https://TU_DOMINIO/seguridad/politica
+# Opcional: tu clave pública para recibir informes cifrados
+# Encryption: https://TU_DOMINIO/.well-known/clave-seguridad.asc
+# Opcional: página donde das las gracias a quien informa
+# Acknowledgments: https://TU_DOMINIO/seguridad/agradecimientos

@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guias/laboratorio-ot-docker/",
     "/guias/secure-cra-ayuda/",
     "/guias/cra-aviso-vulnerabilidades/",
+    "/guias/cra-security-txt/",
     "/live/",
     "/privacidad/",
     "/terminos/",
