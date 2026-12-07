@@ -27,7 +27,7 @@ BLUEPRINTS_TS = ROOT / "src/data/blueprints.ts"
 PAGES_DIR = ROOT / "src/app/blueprints"
 
 VM_USER = "ubuntu"
-VM_HOST = "192.168.1.X"
+VM_HOST = os.environ.get("MIFSUT_VM_HOST", "")
 VM_KEY = "/root/.ssh/tresycuarto_vm"
 VM_REPO = "~/mifsut-web"
 
@@ -251,9 +251,9 @@ def update_blueprints_ts(data: dict) -> None:
 
 def git_commit_push(slug: str) -> None:
     env = {**os.environ, "HOME": "/root",
-           "GIT_AUTHOR_NAME": "mifsut-com",
+           "GIT_AUTHOR_NAME": "MIFSUT",
            "GIT_AUTHOR_EMAIL": "hola@mifsut.com",
-           "GIT_COMMITTER_NAME": "mifsut-com",
+           "GIT_COMMITTER_NAME": "MIFSUT",
            "GIT_COMMITTER_EMAIL": "hola@mifsut.com"}
     subprocess.run(
         ["git", "-C", str(ROOT), "add",

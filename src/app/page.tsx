@@ -50,7 +50,7 @@ export default function Home() {
         </h1>
 
         <p className="max-w-2xl text-lg text-neutral-400 mb-8 leading-relaxed">
-          Soy MIFSUT. Diseño y despliego plataformas web, agentes de automatización
+          En MIFSUT diseñamos y desplegamos plataformas web, agentes de automatización
           y sistemas embebidos con pantalla táctil. Todo funcionando en producción, con coste
           mínimo y sin gestión manual.
         </p>

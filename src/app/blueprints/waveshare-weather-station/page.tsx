@@ -4,14 +4,14 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Estación meteorológica Waveshare — ESP32-S3 + LVGL | MIFSUT",
-  description: "Estación meteorológica con ESP32-S3, pantalla táctil 7 pulgadas, sensor DHT11 interior y datos exteriores de Open-Meteo API. UI con LVGL, OTA y WiFi. Funcionando en España.",
+  description: "Estación meteorológica con ESP32-S3, pantalla táctil 7 pulgadas, sensor DHT11 interior y datos exteriores de Open-Meteo API. UI con LVGL, OTA y WiFi. En funcionamiento.",
 };
 
 const HARDWARE = [
   { item: "Placa", spec: "Waveshare ESP32-S3-Touch-LCD-7 (800×480, táctil GT911)" },
   { item: "Sensor interior", spec: "DHT11 en GPIO6 via RMT (temperatura y humedad)" },
-  { item: "Datos exteriores", spec: "Open-Meteo API (España 0.000°N, 0.000°E)" },
-  { item: "Conectividad", spec: "WiFi 192.168.1.X, OTA via ElegantOTA v3" },
+  { item: "Datos exteriores", spec: "Open-Meteo API (coordenadas configurables)" },
+  { item: "Conectividad", spec: "WiFi, OTA vía ElegantOTA v3" },
   { item: "Alimentación", spec: "USB-C, funcionamiento 24/7" },
 ];
 
@@ -40,7 +40,7 @@ export default function WaveshareWeatherPage() {
           <span className="text-xs px-2.5 py-1 rounded-full border font-medium text-green-400 bg-green-500/10 border-green-500/20">
             Hardware / IoT
           </span>
-          <span className="text-xs text-neutral-500">Funcionando en España</span>
+          <span className="text-xs text-neutral-500">En funcionamiento</span>
         </div>
         <h1 className="text-3xl font-bold tracking-tight gradient-text mb-3">
           Estación meteorológica Waveshare
@@ -51,13 +51,6 @@ export default function WaveshareWeatherPage() {
           y actualización de firmware OTA por WiFi.
         </p>
         <div className="mt-4">
-          <Link
-            href="https://github.com/mifsut-com/waveshare-weather-station"
-            target="_blank"
-            className="rounded-xl px-4 py-2 text-sm font-semibold border border-white/10 hover:border-indigo-500/30 transition"
-          >
-            Código fuente →
-          </Link>
         </div>
       </header>
 
@@ -118,7 +111,7 @@ export default function WaveshareWeatherPage() {
           PlatformIO y subir el <code className="text-indigo-300">.bin</code> al endpoint HTTP del dispositivo.
         </p>
         <div className="bg-black/30 rounded-xl p-4 font-mono text-xs text-neutral-400">
-          <div>URL: http://192.168.1.X/ota/upload</div>
+          <div>URL: http://&lt;ip-del-dispositivo&gt;/ota/upload</div>
           <div>Usuario: admin | Contraseña: ota1234</div>
           <div className="mt-2 text-neutral-600"># IMPORTANTE: apagar y encender tras OTA</div>
           <div className="text-neutral-600"># El reset SW no reinicializa el panel RGB</div>

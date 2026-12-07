@@ -18,7 +18,7 @@ export default function Navbar() {
           <Link href="/dmarc" className="hover:text-white transition">Comprobador DMARC</Link>
           <Link href="/blueprints" className="hover:text-white transition">Proyectos</Link>
           <Link href="/live" className="hover:text-white transition">Estado IA</Link>
-          <Link href="/sobre-mi" className="hover:text-white transition">Sobre mí</Link>
+          <Link href="/sobre-mi" className="hover:text-white transition">Sobre MIFSUT</Link>
         </nav>
 
         <div className="hidden md:flex items-center gap-3">
@@ -42,7 +42,7 @@ export default function Navbar() {
           <Link href="/dmarc" onClick={() => setOpen(false)} className="text-neutral-300 hover:text-white">Comprobador DMARC</Link>
           <Link href="/blueprints" onClick={() => setOpen(false)} className="text-neutral-300 hover:text-white">Proyectos</Link>
           <Link href="/live" onClick={() => setOpen(false)} className="text-neutral-300 hover:text-white">Estado IA</Link>
-          <Link href="/sobre-mi" onClick={() => setOpen(false)} className="text-neutral-300 hover:text-white">Sobre mí</Link>
+          <Link href="/sobre-mi" onClick={() => setOpen(false)} className="text-neutral-300 hover:text-white">Sobre MIFSUT</Link>
           <Link href="/colaboracion" onClick={() => setOpen(false)} className="mt-2 text-center px-4 py-2 rounded-xl bg-indigo-600 text-white font-medium">
             Colaborar →
           </Link>

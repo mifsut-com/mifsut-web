@@ -62,13 +62,6 @@ export default function RiegoControllerPage() {
           abono / post-riego y sistema de seguridad con watchdog y E-STOP.
         </p>
         <div className="mt-4">
-          <Link
-            href="https://github.com/mifsut-com/riego-controller"
-            target="_blank"
-            className="rounded-xl px-4 py-2 text-sm font-semibold border border-white/10 hover:border-indigo-500/30 transition"
-          >
-            Código fuente →
-          </Link>
         </div>
       </header>
 

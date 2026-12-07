@@ -35,7 +35,7 @@ export const blueprints: Blueprint[] = [
   {
     slug: "waveshare-weather-station",
     title: "Estación meteorológica Waveshare",
-    summary: "Estación meteorológica con pantalla táctil 7\" en ESP32-S3. Sensor DHT11 interior, datos exteriores de Open-Meteo API, UI con LVGL y actualización OTA. Funcionando en España.",
+    summary: "Estación meteorológica con pantalla táctil 7\" en ESP32-S3. Sensor DHT11 interior, datos exteriores de Open-Meteo API, UI con LVGL y actualización OTA. En funcionamiento continuo.",
     href: "/blueprints/waveshare-weather-station",
     tags: ["ESP32-S3", "LVGL", "C++", "PlatformIO", "IoT"],
     category: "Hardware / IoT",

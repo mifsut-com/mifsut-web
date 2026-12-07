@@ -109,13 +109,6 @@ export default function TresyCuartoPage() {
             Ver plataforma →
           </Link>
           <Link
-            href="https://github.com/mifsut-com/tresycuarto.com"
-            target="_blank"
-            className="rounded-xl px-4 py-2 text-sm font-semibold border border-white/10 hover:border-indigo-500/30 transition"
-          >
-            Código fuente
-          </Link>
-          <Link
             href="https://instagram.com/somos.tresycuarto"
             target="_blank"
             className="rounded-xl px-4 py-2 text-sm font-semibold border border-white/10 hover:border-indigo-500/30 transition"

@@ -16,7 +16,7 @@ export default function Footer() {
           <p className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-4">Proyectos</p>
           <ul className="space-y-2 text-sm text-neutral-400">
             <li><Link href="/blueprints" className="hover:text-white transition">Ver todos</Link></li>
-            <li><Link href="/sobre-mi" className="hover:text-white transition">Sobre mí</Link></li>
+            <li><Link href="/sobre-mi" className="hover:text-white transition">Sobre MIFSUT</Link></li>
             <li><Link href="/colaboracion" className="hover:text-white transition">Colaborar</Link></li>
             <li><Link href="/live" className="hover:text-white transition">Estado IA</Link></li>
           </ul>
@@ -33,7 +33,7 @@ export default function Footer() {
 
       <div className="border-t border-white/5">
         <div className="mx-auto max-w-6xl px-6 py-5 flex flex-col md:flex-row items-center justify-between text-xs text-neutral-600 gap-2">
-          <p>© {new Date().getFullYear()} MIFSUT · MIFSUT</p>
+          <p>© {new Date().getFullYear()} MIFSUT</p>
           <div className="flex items-center gap-4">
             <Link href="/privacidad" className="hover:text-white transition">Privacidad</Link>
             <Link href="/terminos" className="hover:text-white transition">Términos</Link>

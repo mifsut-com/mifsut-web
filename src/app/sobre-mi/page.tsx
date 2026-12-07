@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: "Sobre mí — MIFSUT",
-  description: "Soy MIFSUT. Construyo plataformas web con IA, sistemas embebidos con ESP32 y pipelines de automatización. Basado en España.",
+  title: "Sobre MIFSUT",
+  description: "MIFSUT construye plataformas web con IA, sistemas embebidos con ESP32 y pipelines de automatización.",
 };
 
 const AREAS = [
@@ -34,12 +34,12 @@ export default function SobreMi() {
     <main className="mx-auto max-w-3xl px-6 py-16">
 
       <header className="mb-12">
-        <p className="text-xs uppercase tracking-widest text-indigo-400 font-semibold mb-3">Sobre mí</p>
+        <p className="text-xs uppercase tracking-widest text-indigo-400 font-semibold mb-3">Sobre MIFSUT</p>
         <h1 className="text-4xl font-extrabold tracking-tight mb-4">
           MIFSUT
         </h1>
         <p className="text-neutral-400 text-lg leading-relaxed">
-          Construyo cosas que funcionan solas. Desde plataformas web gestionadas por agentes IA
+          Construimos cosas que funcionan solas. Desde plataformas web gestionadas por agentes IA
           hasta controladores industriales con pantalla táctil. Todo desplegado en producción,
           con infraestructura propia y coste operativo mínimo.
         </p>
@@ -47,12 +47,12 @@ export default function SobreMi() {
 
       <section className="rounded-2xl border border-white/7 bg-white/[0.02] p-6 mb-8">
         <p className="text-neutral-400 leading-relaxed mb-4">
-          Basado en España (España). Llevo años construyendo sistemas de automatización
+          Llevamos años construyendo sistemas de automatización
           e infraestructura: empezando por la seguridad corporativa y derivando hacia la IA,
           el IoT y las plataformas de contenido.
         </p>
         <p className="text-neutral-400 leading-relaxed">
-          Me gusta la idea de que una plataforma pueda funcionar de forma completamente autónoma:
+          Nos gusta la idea de que una plataforma pueda funcionar de forma completamente autónoma:
           que scrape, enriquezca, genere contenido y lo distribuya sin intervención manual.
           <strong className="text-white"> tresycuarto.com</strong> es el ejemplo más completo
           de eso hasta ahora.
@@ -75,7 +75,7 @@ export default function SobreMi() {
       <section className="rounded-2xl border border-indigo-500/20 bg-indigo-500/[0.04] p-6">
         <h2 className="text-lg font-semibold mb-2">¿Hablamos?</h2>
         <p className="text-neutral-400 text-sm mb-4">
-          Si tienes un proyecto interesante o quieres colaborar en algo, escríbeme.
+          Si tienes un proyecto interesante o quieres colaborar en algo, escríbenos.
         </p>
         <p className="text-sm font-semibold text-indigo-300">hola@mifsut.com</p>
       </section>

@@ -7,7 +7,7 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "MIFSUT — MIFSUT · Proyectos de IA, IoT y automatización", template: "%s | MIFSUT" },
+  title: { default: "MIFSUT · Proyectos de IA, IoT y automatización", template: "%s | MIFSUT" },
   description: "Portfolio de MIFSUT: plataformas web con IA, sistemas IoT con ESP32, automatización con Python y Cloudflare. Proyectos reales en producción.",
   metadataBase: new URL("https://mifsut.com"),
   applicationName: "MIFSUT",
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://mifsut.com",
     siteName: "MIFSUT",
-    title: "MIFSUT — MIFSUT · Proyectos de IA, IoT y automatización",
+    title: "MIFSUT · Proyectos de IA, IoT y automatización",
     description: "Portfolio de MIFSUT: plataformas web con IA, sistemas IoT con ESP32, automatización con Python y Cloudflare.",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MIFSUT — MIFSUT · Proyectos de IA, IoT y automatización",
+    title: "MIFSUT · Proyectos de IA, IoT y automatización",
     description: "Portfolio de proyectos reales: IA, IoT, ESP32, Cloudflare, Python.",
   },
 };

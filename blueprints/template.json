@@ -11,7 +11,7 @@
   "description": "Descripción larga del blueprint. Qué problema resuelve, cómo funciona y qué valor aporta.",
 
   "link_live": "https://ejemplo.com",
-  "link_github": "https://github.com/mifsut-com/repo",
+  "link_github": "",
 
   "metrics": [
     { "label": "Tiempo de setup", "value": "< 1h" },
