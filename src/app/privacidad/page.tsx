@@ -36,8 +36,8 @@ export default function Privacidad() {
               correo electrónico, con el único fin de responderte.
             </li>
             <li>
-              <strong className="text-white">Si reservas plaza o pides un arreglo desde una herramienta
-              (clasificador CRA o comprobador DMARC):</strong> tu correo, el nombre de tu empresa y el producto
+              <strong className="text-white">Si reservas plaza, pides un arreglo o te apuntas a una lista de espera desde
+              una herramienta (clasificador CRA, comprobador DMARC o fw-sbom):</strong> tu correo, el nombre de tu empresa y el producto
               o dominio que indiques, además del resultado de la herramienta. Se usan únicamente para
               escribirte sobre esa solicitud. La base legal es tu consentimiento, que das al marcar la casilla
               del formulario. No se pide ningún pago ni dato bancario.

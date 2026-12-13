@@ -1,8 +1,8 @@
-// POST /api/lead — guarda una reserva (CRA) o una solicitud (DMARC). No hay pago.
+// POST /api/lead — guarda una reserva (CRA), una solicitud (DMARC) o un alta en la lista de espera de la vigilancia (fw-sbom). No hay pago.
 import { json, origenValido, bajoTope, leerCuerpo, recorta } from "../../lib-fn/comun.js";
 
 const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
-const INTENCION = { cra: "reserva", dmarc: "solicitud" };
+const INTENCION = { cra: "reserva", dmarc: "solicitud", vigilancia: "lista" };
 
 export const onRequestPost = async ({ request, env }) => {
   if (!origenValido(request)) return json({ ok: false, error: "origen" }, 403);

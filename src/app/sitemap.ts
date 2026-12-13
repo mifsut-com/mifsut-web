@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/colaboracion/",
     "/cra/",
     "/dmarc/",
+    "/fw-sbom/",
     "/guias/cra-firmware-esp32/",
     "/guias/laboratorio-ot-docker/",
     "/guias/secure-cra-ayuda/",

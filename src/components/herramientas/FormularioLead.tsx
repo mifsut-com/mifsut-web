@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 type Props = {
-  herramienta: "cra" | "dmarc";
+  herramienta: "cra" | "dmarc" | "vigilancia";
   boton: string;
   // Campo propio de cada herramienta (producto o dominio) y datos que acompañan a la solicitud
   campo: { nombre: "producto" | "dominio"; etiqueta: string; ejemplo: string; valor?: string };
