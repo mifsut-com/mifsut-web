@@ -88,7 +88,7 @@ export default function Guia() {
           Abrir el clasificador CRA
         </Link>
         <p className="text-neutral-400 leading-relaxed mt-4">
-          Y para el paso 2 y el 3: <Link href="/fw-sbom/" className="underline hover:text-white">fw-sbom</Link>, herramienta
+          Y para el paso 2 y el 3: <Link href="/mifsut-scan/" className="underline hover:text-white">MIFSUT Scan</Link>, herramienta
           libre que saca el SBOM de tu proyecto ESP32 (con el núcleo de Espressif que va dentro) y cruza sus
           vulnerabilidades.
         </p>

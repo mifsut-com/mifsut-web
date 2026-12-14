@@ -37,7 +37,7 @@ export default function Privacidad() {
             </li>
             <li>
               <strong className="text-white">Si reservas plaza, pides un arreglo o te apuntas a una lista de espera desde
-              una herramienta (clasificador CRA, comprobador DMARC o fw-sbom):</strong> tu correo, el nombre de tu empresa y el producto
+              una herramienta (clasificador CRA, comprobador DMARC o MIFSUT Scan):</strong> tu correo, el nombre de tu empresa y el producto
               o dominio que indiques, además del resultado de la herramienta. Se usan únicamente para
               escribirte sobre esa solicitud. La base legal es tu consentimiento, que das al marcar la casilla
               del formulario. No se pide ningún pago ni dato bancario.

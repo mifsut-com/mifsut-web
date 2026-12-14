@@ -3,10 +3,10 @@ import Link from "next/link";
 import FormularioLead from "@/components/herramientas/FormularioLead";
 
 export const metadata: Metadata = {
-  title: "fw-sbom: SBOM y vulnerabilidades de tu firmware ESP32 para el CRA",
+  title: "MIFSUT Scan: SBOM y vulnerabilidades de tu firmware ESP32 para el CRA",
   description:
     "Herramienta libre: saca la lista de componentes (SBOM CycloneDX) de un proyecto PlatformIO/Arduino o ESP-IDF, con el núcleo de Espressif que va dentro, cruza las vulnerabilidades conocidas y prepara el informe para el expediente del CRA.",
-  alternates: { canonical: "/fw-sbom/" },
+  alternates: { canonical: "/mifsut-scan/" },
 };
 
 const QUE = [
@@ -28,13 +28,13 @@ const QUE = [
   },
 ];
 
-export default function FwSbom() {
+export default function MifsutScan() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-16">
       <header className="mb-10">
         <p className="text-xs uppercase tracking-widest text-indigo-400 font-semibold mb-3">Herramienta libre · CRA</p>
         <h1 className="text-4xl font-extrabold tracking-tight mb-4">
-          fw-sbom: <span className="gradient-text">qué lleva tu firmware ESP32 y qué le afecta</span>
+          MIFSUT Scan: <span className="gradient-text">qué lleva tu firmware ESP32 y qué le afecta</span>
         </h1>
         <p className="text-neutral-400 text-lg leading-relaxed">
           Para fabricantes pequeños que hacen su firmware con PlatformIO, Arduino o ESP-IDF y tienen que cumplir el
@@ -42,7 +42,7 @@ export default function FwSbom() {
         </p>
         <p className="mt-4">
           <a
-            href="https://github.com/mifsut-com/fw-sbom"
+            href="https://github.com/mifsut-com/mifsut-scan"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block rounded-xl px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition"
@@ -55,13 +55,13 @@ export default function FwSbom() {
       <section className="mb-10">
         <h2 className="text-xl font-semibold mb-3">Úsala en un minuto</h2>
         <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`git clone https://github.com/mifsut-com/fw-sbom
-python3 fw-sbom/fw_sbom.py mi-proyecto --check \\
+{`pip install mifsut-scan==3.0.0
+mifsut-scan mi-proyecto --check \\
     -o sbom.cdx.json --report informe-cra.md --lang es`}
         </pre>
         <p className="text-neutral-400 leading-relaxed mt-4 mb-3">O en cada push, con GitHub Actions:</p>
         <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`- uses: mifsut-com/fw-sbom@v2
+{`- uses: mifsut-com/mifsut-scan@v3
   with:
     fail-on: high      # falla si hay una vulnerabilidad alta sin decidir
     lang: es`}
@@ -85,12 +85,12 @@ python3 fw-sbom/fw_sbom.py mi-proyecto --check \\
           arduino-esp32 hasta la 3.3.7 reserva en la pila un búfer del tamaño que manda el cliente al subir un fichero.
           Cualquier equipo de la red puede tumbarlo, y la petición se procesa antes de pedir la contraseña. Si tu
           firmware usa <code>WebServer</code> (por ejemplo, para la actualización por OTA), te afecta, y en tu
-          platformio.ini no aparece por ningún lado. fw-sbom lo encuentra y te dice si ese código está enlazado.
+          platformio.ini no aparece por ningún lado. MIFSUT Scan lo encuentra y te dice si ese código está enlazado.
         </p>
       </section>
 
       <section className="mt-12 rounded-xl border border-indigo-500/30 bg-indigo-500/[0.04] p-6">
-        <h2 className="text-lg font-semibold mb-2">Vigilancia continua (en preparación)</h2>
+        <h2 className="text-lg font-semibold mb-2">MIFSUT Vigilancia: tu firmware vigilado cada día (en preparación)</h2>
         <p className="text-neutral-400 leading-relaxed mb-4">
           La herramienta te da la foto de hoy. El CRA te pide vigilar cada versión publicada durante todo el periodo de
           soporte y avisar en 24 horas si una vulnerabilidad se está explotando. Estamos preparando un servicio que lo
@@ -107,7 +107,7 @@ python3 fw-sbom/fw_sbom.py mi-proyecto --check \\
       </section>
 
       <p className="mt-10 text-sm text-neutral-500 leading-relaxed">
-        fw-sbom es una ayuda para preparar las pruebas del expediente: la evaluación del producto sigue siendo tuya.
+        MIFSUT Scan es una ayuda para preparar las pruebas del expediente: la evaluación del producto sigue siendo tuya.
         Revisa el resultado antes de presentarlo. Paso a paso en la guía{" "}
         <Link href="/guias/sbom-platformio-esp32/" className="underline hover:text-white">
           SBOM de un proyecto PlatformIO

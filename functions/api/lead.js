@@ -1,4 +1,4 @@
-// POST /api/lead — guarda una reserva (CRA), una solicitud (DMARC) o un alta en la lista de espera de la vigilancia (fw-sbom). No hay pago.
+// POST /api/lead — guarda una reserva (CRA), una solicitud (DMARC) o un alta en la lista de espera de la vigilancia (MIFSUT Scan). No hay pago.
 import { json, origenValido, bajoTope, leerCuerpo, recorta } from "../../lib-fn/comun.js";
 
 const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;

@@ -60,12 +60,12 @@ export default function Guia() {
           <p className="text-neutral-400 leading-relaxed mb-3">
             PlatformIO no genera un SBOM por sí solo (hay una petición abierta en su repositorio desde hace tiempo).
             Para ESP-IDF puro existe <code>esp-idf-sbom</code>, de Espressif. Para PlatformIO y Arduino puedes usar{" "}
-            <Link href="/fw-sbom/" className="underline hover:text-white">fw-sbom</Link>, que es libre (MIT), solo
+            <Link href="/mifsut-scan/" className="underline hover:text-white">MIFSUT Scan</Link>, que es libre (MIT), solo
             necesita Python 3 y no envía tu código a ningún sitio:
           </p>
           <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`git clone https://github.com/mifsut-com/fw-sbom
-python3 fw-sbom/fw_sbom.py mi-proyecto -o sbom.cdx.json`}
+{`pip install mifsut-scan==3.0.0
+mifsut-scan mi-proyecto -o sbom.cdx.json`}
           </pre>
           <p className="text-neutral-400 leading-relaxed mt-3 mb-3">
             Con el proyecto de arriba, esto es lo que dice de verdad:
@@ -101,7 +101,7 @@ python3 fw-sbom/fw_sbom.py mi-proyecto -o sbom.cdx.json`}
         <section>
           <h2 className="text-xl font-semibold mb-3">4. Añadir las vulnerabilidades (y no ahogarte en ellas)</h2>
           <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`python3 fw-sbom/fw_sbom.py mi-proyecto --check \\
+{`mifsut-scan mi-proyecto --check \\
     -o sbom.cdx.json --report informe-cra.md --lang es`}
           </pre>
           <p className="text-neutral-400 leading-relaxed mt-3 mb-3">
@@ -122,7 +122,7 @@ python3 fw-sbom/fw_sbom.py mi-proyecto -o sbom.cdx.json`}
           </ul>
           <p className="text-neutral-400 leading-relaxed mt-3">
             Tus decisiones («esta no me afecta, y por esto») se guardan en un fichero{" "}
-            <code>fw-sbom.vex.json</code> junto a <code>platformio.ini</code> y pasan al SBOM. Así el expediente técnico
+            <code>mifsut-scan.vex.json</code> junto a <code>platformio.ini</code> y pasan al SBOM. Así el expediente técnico
             lleva la lista y el razonamiento, no solo la lista.
           </p>
         </section>
@@ -134,7 +134,7 @@ python3 fw-sbom/fw_sbom.py mi-proyecto -o sbom.cdx.json`}
             ponerlo en la integración continua:
           </p>
           <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`- uses: mifsut-com/fw-sbom@v2
+{`- uses: mifsut-com/mifsut-scan@v3
   with:
     fail-on: high
     lang: es`}
