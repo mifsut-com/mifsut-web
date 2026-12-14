@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guias/secure-cra-ayuda/",
     "/guias/cra-aviso-vulnerabilidades/",
     "/guias/cra-security-txt/",
+    "/guias/sbom-platformio-esp32/",
     "/live/",
     "/privacidad/",
     "/terminos/",

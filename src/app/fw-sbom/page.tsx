@@ -108,7 +108,11 @@ python3 fw-sbom/fw_sbom.py mi-proyecto --check \\
 
       <p className="mt-10 text-sm text-neutral-500 leading-relaxed">
         fw-sbom ayuda a preparar las pruebas del expediente, pero no certifica el cumplimiento. Revisa el resultado
-        antes de presentarlo. Más contexto en la guía{" "}
+        antes de presentarlo. Paso a paso en la guía{" "}
+        <Link href="/guias/sbom-platformio-esp32/" className="underline hover:text-white">
+          SBOM de un proyecto PlatformIO
+        </Link>
+        ; más contexto en la guía{" "}
         <Link href="/guias/cra-firmware-esp32/" className="underline hover:text-white">
           CRA para firmware ESP32 y PLC
         </Link>

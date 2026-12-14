@@ -75,6 +75,11 @@ export default function CRA() {
           <a href="/guias/cra-security-txt/" className="underline hover:text-white">
             security.txt y política de divulgación
           </a>
+          {" "}
+          ·{" "}
+          <a href="/guias/sbom-platformio-esp32/" className="underline hover:text-white">
+            SBOM de un proyecto PlatformIO
+          </a>
           .
         </p>
         <p className="mt-4 text-sm text-neutral-500">
