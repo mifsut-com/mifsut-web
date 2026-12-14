@@ -149,7 +149,7 @@ python3 fw-sbom/fw_sbom.py mi-proyecto -o sbom.cdx.json`}
           <p className="text-neutral-400 leading-relaxed">
             El mapa de enlazado dice qué hay en el binario, no qué se ejecuta. Los rangos de versiones del NVD a veces
             están mal en ramas de mantenimiento, por eso cada hallazgo empieza «por decidir» y no «grave» o «ignorable».
-            Ayuda a montar las pruebas, no certifica que cumplas el CRA. Para el resto de obligaciones (avisos en 24 horas,
+            Ayuda a montar las pruebas del expediente; la evaluación del producto sigue siendo tuya. Para el resto de obligaciones (avisos en 24 horas,
             contacto de seguridad, actualizaciones) mira la{" "}
             <Link href="/guias/cra-firmware-esp32/" className="underline hover:text-white">guía de CRA para firmware</Link>{" "}
             y la de{" "}
