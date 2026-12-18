@@ -2,9 +2,9 @@ import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Inter } from "next/font/google";
+import { Archivo } from "next/font/google";
 
-const inter = Inter({ subsets: ["latin"] });
+const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], display: "swap" });
 
 export const metadata: Metadata = {
   title: { default: "MIFSUT · Proyectos de IA, IoT y automatización", template: "%s | MIFSUT" },
@@ -34,7 +34,7 @@ export const viewport: Viewport = { themeColor: "#0f0f12" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className={`${inter.className} min-h-dvh bg-[#0f0f12] text-neutral-50 antialiased`}>
+      <body className={`${archivo.className} min-h-dvh bg-[#0f0f12] text-neutral-50 antialiased`}>
         <Navbar />
         {children}
         <Footer />

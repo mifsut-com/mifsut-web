@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="mt-24 border-t border-white/5">
+    <footer className="pie mt-24 border-t border-white/5">
       <div className="mx-auto max-w-6xl px-6 py-14 grid gap-10 md:grid-cols-3">
         <div className="md:col-span-1">
           <span className="font-bold text-lg gradient-text">MIFSUT</span>
@@ -25,6 +25,7 @@ export default function Footer() {
         <div>
           <p className="text-xs font-semibold uppercase tracking-widest text-neutral-500 mb-4">Herramientas gratuitas</p>
           <ul className="space-y-2 text-sm text-neutral-400">
+            <li><Link href="/mifsut-scan" className="hover:text-white transition">MIFSUT Scan</Link></li>
             <li><Link href="/cra" className="hover:text-white transition">Clasificador CRA</Link></li>
             <li><Link href="/dmarc" className="hover:text-white transition">Comprobador SPF, DKIM y DMARC</Link></li>
           </ul>
@@ -37,7 +38,6 @@ export default function Footer() {
           <div className="flex items-center gap-4">
             <Link href="/privacidad" className="hover:text-white transition">Privacidad</Link>
             <Link href="/terminos" className="hover:text-white transition">Términos</Link>
-            <span>Next.js · Cloudflare Pages</span>
           </div>
         </div>
       </div>
