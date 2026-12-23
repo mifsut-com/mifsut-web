@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "lamevaescola.com — Herramientas para docentes | MIFSUT",
+  title: "lamevaescola.com — Herramientas para docentes",
   description: "Plataforma con 9 herramientas de aula para docentes: generador de rúbricas, exámenes, planes de lección y más. Desplegada en Cloudflare Pages con newsletter vía Brevo.",
 };
 

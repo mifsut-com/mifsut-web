@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "Estación meteorológica Waveshare — ESP32-S3 + LVGL | MIFSUT",
+  title: "Estación meteorológica Waveshare — ESP32-S3 + LVGL",
   description: "Estación meteorológica con ESP32-S3, pantalla táctil 7 pulgadas, sensor DHT11 interior y datos exteriores de Open-Meteo API. UI con LVGL, OTA y WiFi. En funcionamiento.",
 };
 

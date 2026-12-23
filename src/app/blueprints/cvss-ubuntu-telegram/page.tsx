@@ -9,7 +9,7 @@ import {
 } from "@/lib/github";
 
 export const metadata: Metadata = {
-  title: "CVSS Ubuntu → Telegram | Blueprints | MIFSUT",
+  title: "CVSS Ubuntu → Telegram",
   description:
     "Blueprint de n8n que envía avisos de seguridad de Ubuntu a Telegram filtrando por un umbral CVSS mínimo.",
 };

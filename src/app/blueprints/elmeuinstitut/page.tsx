@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "elmeuinstitut.com — Plataforma para institutos | MIFSUT",
+  title: "elmeuinstitut.com — Plataforma para institutos",
   description: "Plataforma educativa para institutos: herramientas específicas para ESO, Batxillerat y FP. Desplegada en Cloudflare Pages con dominio propio.",
 };
 

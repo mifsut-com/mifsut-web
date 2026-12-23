@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "Controlador de riego FERTICONTROL — ESP32-S3 + Modbus | MIFSUT",
+  title: "Controlador de riego FERTICONTROL — ESP32-S3 + Modbus",
   description: "Sistema de fertirrigación industrial con pantalla táctil 7\", 30 programas, 8 zonas RS-485 Modbus, fases automáticas y watchdog de seguridad. ESP32-S3 + LVGL.",
 };
 

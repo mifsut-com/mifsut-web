@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   applicationName: "MIFSUT",
   keywords: ["IA", "IoT", "ESP32", "Next.js", "Cloudflare", "automatización", "Python", "portfolio"],
   authors: [{ name: "MIFSUT" }],
-  icons: [{ url: "/favicon.svg", type: "image/svg+xml" }],
   openGraph: {
     type: "website",
     url: "https://mifsut.com",

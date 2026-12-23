@@ -11,9 +11,9 @@ export const blueprints: Blueprint[] = [
   {
     slug: "tresycuarto",
     title: "tresycuarto.com",
-    summary: "Plataforma de tardeo en España gestionada por agentes IA: 63 ciudades, 10.000+ locales enriquecidos con Google Places, Reels automáticos publicados en Instagram y newsletter diaria personalizada. Coste operativo cero.",
+    summary: "Guía de tardeo en España con más de 43.000 locales en 90 ciudades, rutas, agenda de eventos y newsletter por ciudad, mantenida por agentes que corren en un servidor propio con IA local.",
     href: "/blueprints/tresycuarto",
-    tags: ["Next.js", "Cloudflare D1", "Python", "Google Places", "Instagram API", "edge-tts"],
+    tags: ["Next.js", "Cloudflare D1", "Python", "Ollama", "OpenStreetMap"],
     category: "IA + Web",
   },
   {

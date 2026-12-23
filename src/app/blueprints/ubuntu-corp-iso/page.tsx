@@ -3,7 +3,7 @@ import Link from "next/link";
 
 
 export const metadata: Metadata = {
-  title: "ISO corporativa Ubuntu 24.04 — Autoinstall + LUKS | MIFSUT",
+  title: "ISO corporativa Ubuntu 24.04 — Autoinstall + LUKS",
   description: "ISO Ubuntu Desktop 24.04 para despliegue corporativo 100% automático: USB → instalación sin intervención. LUKS dm_crypt, 7 idiomas, NetworkManager, drivers Nvidia.",
 };
 
