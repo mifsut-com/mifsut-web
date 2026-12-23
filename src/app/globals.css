@@ -1,7 +1,53 @@
 @import "tailwindcss";
 
+/* 23/12/2026: todo el sitio pasa al estilo claro de la portada.
+   Las páginas usan las clases de Tailwind del diseño oscuro antiguo (text-white,
+   text-neutral-400, indigo…); aquí se reasignan esos colores a la paleta clara
+   para no tener que reescribir cada página. */
+@theme {
+  --color-white: #18212d;
+  --color-black: #ffffff;
+  --color-neutral-50: #18212d;
+  --color-neutral-100: #1c2632;
+  --color-neutral-200: #222c39;
+  --color-neutral-300: #2f3a48;
+  --color-neutral-400: #46515f;
+  --color-neutral-500: #5b6675;
+  --color-neutral-600: #6b7684;
+  --color-neutral-700: #9aa4af;
+  --color-neutral-800: #cdd4db;
+  --color-neutral-900: #ffffff;
+  --color-neutral-950: #ffffff;
+  --color-indigo-200: #1f4fbf;
+  --color-indigo-300: #1f4fbf;
+  --color-indigo-400: #1f4fbf;
+  --color-indigo-500: #f5c518;
+  --color-indigo-600: #f5c518;
+  --color-indigo-700: #e0b000;
+  --color-violet-400: #5b3fb5;
+  --color-purple-400: #6b2fa6;
+  --color-sky-400: #0b6e99;
+  --color-sky-500: #0b6e99;
+  --color-blue-400: #1f4fbf;
+  --color-green-400: #1d7a3e;
+  --color-green-500: #1d9a4a;
+  --color-emerald-200: #17663a;
+  --color-emerald-300: #17663a;
+  --color-amber-200: #8a5a00;
+  --color-amber-300: #8a5a00;
+  --color-amber-400: #8a5a00;
+  --color-amber-500: #c98a00;
+  --color-red-300: #b42318;
+  --color-red-400: #b42318;
+  --color-red-500: #d92d20;
+  --color-rose-300: #b4233f;
+  --color-orange-400: #b54708;
+  --color-orange-500: #e07b00;
+  --color-yellow-400: #f5c518;
+}
+
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --accent: #6366f1;
   --accent-2: #8b5cf6;
   --surface: #0f0f12;
@@ -11,29 +57,10 @@
 
 html, body { height: 100%; scroll-behavior: smooth; }
 
-.gradient-text {
-  background: linear-gradient(135deg, #6366f1, #a78bfa, #38bdf8);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.gradient-border {
-  border: 1px solid transparent;
-  background: linear-gradient(var(--surface-2), var(--surface-2)) padding-box,
-              linear-gradient(135deg, #6366f1, #a78bfa) border-box;
-}
-
-.hero-glow {
-  position: absolute;
-  width: 600px;
-  height: 600px;
-  background: radial-gradient(circle, rgba(99,102,241,0.12) 0%, transparent 70%);
-  pointer-events: none;
-  top: -100px;
-  left: 50%;
-  transform: translateX(-50%);
-}
+/* Restos del diseño oscuro: ahora sin degradados (eran el aspecto «hecho con IA») */
+.gradient-text { color: inherit; }
+.gradient-border { border: 1px solid #cdd4db; background: #fff; }
+.hero-glow { display: none; }
 
 /* ===== Portada clara (rediseño 18/12/2026) =====
    Papel de aluminio, tinta azul marino y cinta de rotuladora amarilla. */
@@ -46,7 +73,8 @@ html, body { height: 100%; scroll-behavior: smooth; }
   --senal: #1f4fbf;
 }
 
-body:has(.home-claro) { background: var(--papel); color: var(--tinta); color-scheme: light; }
+body { background: var(--papel); color: var(--tinta); }
+h1, h2 { font-stretch: 112%; }
 
 .home-claro { color: var(--tinta); }
 .home-ancho { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
@@ -134,9 +162,13 @@ body:has(.home-claro) { background: var(--papel); color: var(--tinta); color-sch
 .marca-cinta { background: var(--cinta); color: var(--tinta); font-stretch: 125%; font-weight: 800; padding: .1em .35em; border-radius: 2px; letter-spacing: .02em; }
 
 /* Pie en la portada clara (el resto de páginas sigue en oscuro) */
-body:has(.home-claro) .pie { margin-top: 0; border-color: var(--raya); color: var(--tinta); }
-body:has(.home-claro) .pie .gradient-text { background: var(--cinta); -webkit-text-fill-color: var(--tinta); color: var(--tinta); font-stretch: 125%; font-weight: 800; padding: .1em .35em; border-radius: 2px; }
-body:has(.home-claro) .pie p, body:has(.home-claro) .pie li, body:has(.home-claro) .pie a { color: var(--gris); }
-body:has(.home-claro) .pie a:hover { color: var(--senal); }
-body:has(.home-claro) .pie .uppercase { text-transform: none; letter-spacing: 0; font-size: .95rem; color: var(--tinta); }
-body:has(.home-claro) .pie > div { border-color: var(--raya); }
+.pie { border-color: var(--raya); color: var(--tinta); }
+body:has(.home-claro) .pie { margin-top: 0; }
+.pie .gradient-text { background: var(--cinta); -webkit-text-fill-color: var(--tinta); color: var(--tinta); font-stretch: 125%; font-weight: 800; padding: .1em .35em; border-radius: 2px; }
+.pie p, .pie li, .pie a { color: var(--gris); }
+.pie a:hover { color: var(--senal); }
+.pie .uppercase { text-transform: none; letter-spacing: 0; font-size: .95rem; color: var(--tinta); }
+.pie > div { border-color: var(--raya); }
+
+/* Etiquetas en mayúsculas con letras separadas: otro rasgo de plantilla; en minúscula normal */
+.uppercase.tracking-widest, .uppercase.tracking-wider { text-transform: none; letter-spacing: 0; font-size: .9rem; }

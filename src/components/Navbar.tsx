@@ -1,6 +1,5 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const ENLACES = [
@@ -13,8 +12,8 @@ const ENLACES = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  // La portada estrena el diseño claro; el resto de páginas sigue en oscuro hasta pasarlas.
-  const claro = usePathname() === "/";
+  // Todo el sitio en claro desde el 23/12/2026 (antes solo la portada).
+  const claro = true;
 
   const cabecera = claro
     ? "sticky top-0 z-50 border-b border-[#cdd4db] bg-[#eef1f3]/95 backdrop-blur"

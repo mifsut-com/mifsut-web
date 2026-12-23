@@ -29,12 +29,12 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { themeColor: "#0f0f12" };
+export const viewport: Viewport = { themeColor: "#eef1f3" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className={`${archivo.className} min-h-dvh bg-[#0f0f12] text-neutral-50 antialiased`}>
+      <body className={`${archivo.className} min-h-dvh antialiased`}>
         <Navbar />
         {children}
         <Footer />
