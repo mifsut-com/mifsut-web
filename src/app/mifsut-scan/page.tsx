@@ -55,7 +55,7 @@ export default function MifsutScan() {
       <section className="mb-10">
         <h2 className="text-xl font-semibold mb-3">Úsala en un minuto</h2>
         <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`pip install mifsut-scan==3.1.0
+{`pip install mifsut-scan==3.2.0
 mifsut-scan mi-proyecto --check \\
     -o sbom.cdx.json --report informe-cra.md --lang es`}
         </pre>
