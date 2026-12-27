@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const QUE = [
   {
     t: "Lo que de verdad lleva tu firmware",
-    c: "Lee platformio.ini y las versiones exactas que PlatformIO instaló en .pio/libdeps, con las librerías que traen otras librerías. Y lo que nadie mira: la plataforma espressif32 trae un arduino-esp32, que va sobre un ESP-IDF, que lleva su mbedTLS y su lwIP. También lee proyectos ESP-IDF (dependencies.lock) sin compilar.",
+    c: "Lee platformio.ini y las versiones exactas que PlatformIO instaló en .pio/libdeps, con las librerías que traen otras librerías. Y lo que nadie mira: la plataforma espressif32 trae un arduino-esp32, que va sobre un ESP-IDF, que lleva su mbedTLS y su lwIP. También lee proyectos ESP-IDF (dependencies.lock) sin compilar y, desde la versión 3.3, proyectos Zephyr y nRF Connect SDK (west.yml): Zephyr, el SDK y cada módulo con su revisión exacta.",
   },
   {
     t: "Vulnerabilidades conocidas, sin ruido",
@@ -55,7 +55,7 @@ export default function MifsutScan() {
       <section className="mb-10">
         <h2 className="text-xl font-semibold mb-3">Úsala en un minuto</h2>
         <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`pip install mifsut-scan==3.2.0
+{`pip install mifsut-scan==3.3.0
 mifsut-scan mi-proyecto --check \\
     -o sbom.cdx.json --report informe-cra.md --lang es`}
         </pre>
