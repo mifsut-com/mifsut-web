@@ -64,7 +64,7 @@ export default function Guia() {
             necesita Python 3 y no envía tu código a ningún sitio:
           </p>
           <pre className="overflow-x-auto rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-neutral-300">
-{`pip install mifsut-scan==3.3.0
+{`pip install mifsut-scan==3.4.0
 mifsut-scan mi-proyecto -o sbom.cdx.json`}
           </pre>
           <p className="text-neutral-400 leading-relaxed mt-3 mb-3">
