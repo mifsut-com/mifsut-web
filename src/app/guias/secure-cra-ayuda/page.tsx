@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FormularioLead from "@/components/herramientas/FormularioLead";
 
 export const metadata: Metadata = {
-  title: "SECURE: ayuda de hasta 30.000 € para cumplir el CRA (guía para pymes)",
+  title: "SECURE: ayuda CRA de hasta 30.000 €, abierta hasta el 29/01/2027",
   description:
-    "Qué es la ayuda SECURE, quién puede pedirla, qué cubre, qué plazos hay y cómo preparar la solicitud si fabricas equipos con firmware.",
+    "Ayuda SECURE para pymes: plazo hasta el 29 de enero de 2027, quién puede pedirla, qué cubre, qué queda fuera y cómo preparar la solicitud.",
   alternates: { canonical: "/guias/secure-cra-ayuda/" },
 };
 
@@ -12,46 +13,47 @@ const BLOQUES = [
   {
     t: "Qué es",
     c: [
-      "SECURE es un proyecto europeo (programa Digital Europa, con el Centro Europeo de Competencia en Ciberseguridad) que reparte dinero a pymes para que cumplan el Reglamento de Ciberresiliencia (CRA).",
-      "La segunda convocatoria se abrió el 1 de octubre de 2026 con 11,5 millones de euros. Se esperan unos 380 proyectos. La primera, de 5 millones, se cerró en marzo de 2026.",
+      "SECURE es un proyecto europeo (programa Digital Europa) que reparte dinero a pymes para que cumplan el Reglamento de Ciberresiliencia (CRA).",
+      "La segunda convocatoria está abierta desde el 1 de octubre de 2026, con 11,5 millones de euros. La web oficial dice que de momento no hay más convocatorias previstas.",
+    ],
+  },
+  {
+    t: "Plazo: 29 de enero de 2027",
+    c: [
+      "El plazo se amplió: se puede presentar hasta el 29 de enero de 2027 a las 23:59 (hora central europea). Si leíste que cerraba el 11 de diciembre de 2026, es la fecha antigua.",
+      "No lo dejes para el final: hace falta firma electrónica cualificada del representante legal (formato PAdES) y los documentos van en inglés.",
     ],
   },
   {
     t: "Cuánto da",
     c: [
-      "Hasta 30.000 € por proyecto, con una cofinanciación del 50 %. Es decir: tú pagas la otra mitad. Para un proyecto de 10.000 € de trabajo, la ayuda sería de 5.000 €.",
-      "La duración máxima del proyecto es de unos 180 días naturales. Hay que planificar el trabajo para que quepa.",
+      "Hasta 30.000 € por empresa, con una cofinanciación del 50 %: tú pagas la otra mitad. Para un proyecto de 10.000 €, la ayuda sería de 5.000 €.",
+      "Se puede pedir un anticipo del 40 % de la ayuda al firmar. El resto llega cuando aprueban el informe final. El proyecto tiene que caber en 180 días naturales.",
     ],
   },
   {
     t: "Quién puede pedirla",
     c: [
-      "Una sola entidad legal que cumpla la definición europea de pyme (micro, pequeña o mediana) y esté constituida en un país de la UE o del EEE.",
-      "Solo se puede presentar una propuesta. Y no se puede mezclar con otra ayuda europea para el mismo trabajo.",
+      "Micro, pequeñas y medianas empresas de la UE o del EEE, cada una por su cuenta (sin consorcios). Los autónomos pueden; una persona sin actividad dada de alta, no.",
+      "Tienes que estar dentro del ámbito del CRA, o previsiblemente estarlo: desarrollar, fabricar, importar o distribuir productos digitales. Una consultora sin producto propio no puede ser beneficiaria.",
+      "La empresa tiene que estar controlada desde países admitidos. Solo se puede presentar una propuesta.",
     ],
   },
   {
-    t: "Qué cubre",
+    t: "Qué cubre y qué no, en esta convocatoria",
     c: [
-      "Según las fuentes que hemos revisado: trabajo de cumplimiento (auditorías, apoyo a la certificación, redacción de políticas), pruebas del producto (análisis de vulnerabilidades, pruebas de intrusión), mejoras de seguridad en producción, gestión de riesgos y de incidentes, formación, y servicios profesionales necesarios.",
-      "Para un fabricante con firmware, los encajes más claros son: la lista de componentes (SBOM) y el proceso de avisos de vulnerabilidades, las pruebas de seguridad del producto, la actualización firmada (OTA) y el expediente técnico.",
-    ],
-  },
-  {
-    t: "Plazos: lo que sabemos y lo que no",
-    c: [
-      "Las fuentes que hemos podido leer (la agencia pública holandesa RVO y una web independiente sobre el CRA) dan como cierre el 11 de diciembre de 2026. Hay una nota posterior que habla de ampliarlo al 29 de enero de 2027, pero no hemos podido contrastarla en la web oficial del proyecto.",
-      "Consejo: da por bueno el 11 de diciembre y confirma la fecha en la web oficial de SECURE antes de empezar. Si se amplía, mejor; si no, no pierdes la ayuda.",
-      "Cobrar la ayuda llega después de la resolución. Cuenta con que el dinero tarda: no dependas de él para pagar el trabajo.",
+      "El anexo oficial de actividades incluye, entre otras: análisis de brechas y de riesgos, formación, pruebas de vulnerabilidades, de laboratorio y de intrusión, desarrollo con seguridad desde el diseño, respuesta a incidentes, riesgo de la cadena de suministro y herramientas de monitorización ligadas a tus productos.",
+      "Ojo, quedan FUERA: la auditoría de un tercero acreditado con certificado CRA (categoría 1), la evaluación por un organismo externo (categoría 9) y el apoyo a la documentación y obligaciones regulatorias del CRA (categoría 15): documentación técnica, declaración de conformidad, evaluaciones de riesgo documentales, periodo de soporte o política de divulgación.",
+      "Tampoco sirve para desarrollar un producto comercial nuevo. Comprueba cada partida contra el anexo 2 antes de ponerla en el presupuesto.",
     ],
   },
   {
     t: "Cómo preparar la solicitud",
     c: [
       "1. Lista tus productos con firmware y averigua en qué clase del CRA caen (el clasificador de abajo te da una primera idea).",
-      "2. Decide qué trabajo quieres que cubra la ayuda y ponle presupuesto: SBOM y proceso de vulnerabilidades, pruebas, actualización firmada, expediente.",
-      "3. Pide presupuesto a quien vaya a hacerlo. Las bases oficiales mandan sobre esta guía: léelas antes de comprometer nada.",
-      "4. Reúne los datos de tu empresa que acrediten que eres pyme y que estás en la UE o el EEE.",
+      "2. Saca la lista de componentes de cada uno y mira qué vulnerabilidades conocidas arrastran: es la forma más rápida de saber qué trabajo necesitas.",
+      "3. Elige actividades admitidas y ponles presupuesto. Pide oferta a quien vaya a hacerlas.",
+      "4. Reúne lo que acredita tu empresa: registro, propiedad y control, últimas cuentas cerradas y la declaración del solicitante.",
     ],
   },
 ];
@@ -92,6 +94,31 @@ export default function Guia() {
         <Link href="/cra/" className="underline hover:text-white">
           Abrir el clasificador CRA
         </Link>
+      </section>
+
+      <p className="mt-10 text-sm text-neutral-500 leading-relaxed">
+        Actualizada el 28 de diciembre de 2026 con las fuentes oficiales:{" "}
+        <a href="https://www.secure4sme.eu/cascade-funding/second-open-call" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">convocatoria</a>,{" "}
+        <a href="https://www.secure4sme.eu/faq" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">preguntas frecuentes</a>,{" "}
+        <a href="https://www.secure4sme.eu/document/open?id=129" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">guía del solicitante</a> y{" "}
+        <a href="https://www.secure4sme.eu/document/open?id=126" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">anexo de actividades</a>.
+      </p>
+
+      <section className="mt-10 rounded-xl border border-indigo-500/30 bg-indigo-500/[0.04] p-6">
+        <h2 className="text-lg font-semibold mb-2">¿Tu firmware es ESP32 o Zephyr? Empieza por saber qué lleva dentro</h2>
+        <p className="text-neutral-400 leading-relaxed mb-4">
+          <Link href="/mifsut-scan/" className="underline hover:text-white">MIFSUT Scan</Link> es una herramienta libre y gratuita que
+          saca la lista de componentes de tu firmware y las vulnerabilidades conocidas. Estamos preparando además un servicio de
+          vigilancia diaria: si te interesa probarlo, apúntate. No está vinculado a SECURE ni te asegura que ningún gasto sea
+          admitido.
+        </p>
+        <FormularioLead
+          herramienta="vigilancia"
+          boton="Apuntarme a la lista"
+          campo={{ nombre: "producto", etiqueta: "¿Qué equipo fabricas? (opcional)", ejemplo: "Sensor industrial con ESP32" }}
+          extra={{ resultado: "guia-secure" }}
+          hecho="Apuntado. Te escribiremos a ese correo cuando abramos las primeras plazas; nada más."
+        />
       </section>
 
       <p className="mt-10 text-sm text-neutral-500 leading-relaxed">
